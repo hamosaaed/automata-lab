@@ -1,0 +1,13 @@
+1. Create an empty repository on github.com named automata-lab (do not add a README).
+2. Description: Interactive DFA/NFA simulator with a Java backend: subset construction, minimization, regex and automata conversion, state elimination.
+3. Topics: automata, dfa, nfa, regular-expressions, theory-of-computation, java
+4. In the project folder (the one containing README.md) run:
+
+git init
+git add .
+git commit -m "Initial commit: automata lab with Java backend and web UI"
+git branch -M main
+git remote add origin https://github.com/USERNAME/automata-lab.git
+git push -u origin main
+
+Replace USERNAME with your GitHub username.
